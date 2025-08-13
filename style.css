@@ -1,0 +1,396 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+div{
+    align-content: start;
+    display: flex;
+    flex-wrap: wrap;
+}
+.kottadiv{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    gap: 8px;
+    padding: 8px;
+    margin-top: 85px;
+    margin-left: 180px;
+    display: flex;
+}
+.karobka1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.karobka2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.karobka3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv2{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    flex-direction: column;
+    gap: 5px;
+}
+.br1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.br2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.br3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv3{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-content: start;
+}
+.t1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.t2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.t3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.t4{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.t5{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv4{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 180px;
+    padding: 8px;
+    gap: 40px;
+}
+.kr1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kr2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kr3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv5{           
+     background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+}                             .nr1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}       .nr2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}       .nr3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv6{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-direction: row-reverse;
+}         .hr1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}        .hr2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}      .hr3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.kottadiv7{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 180px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+}   .n1{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}    .n2{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}    .n3{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}        .kottadiv8{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 40px;
+}      .m1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}      .m2{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .m3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}      .kottadiv9{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+}     .v1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}    .v2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .v3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}      .kottadiv10{
+    background-color: purple;
+    width: 240px;
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 180px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-content: end;
+}      .f1{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .f2{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .f3{
+     background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}      .kottadiv11{
+    background-color: purple;
+    width: 240px; 
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-content: center;
+}      .g1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .g2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .g3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .kottadiv12{
+     background-color: purple;
+    width: 240px; 
+    height: 240px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 85px;
+    margin-left: 50px;
+    padding: 8px;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}      .x1{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .x2{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}     .x3{
+    background-color: orangered;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+    
+
